@@ -1,8 +1,8 @@
 # News Image — 28 November 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261128.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/indra260/news-image-20261128/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/leaderboard)
-[![reward](https://make.fun/badge/news-image-20261128/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/indra260/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/indra260/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A one-day newspaper front page that sums up the world's news of
 **Saturday 28 November 2026** in a single 1024×1024 image — built for the
